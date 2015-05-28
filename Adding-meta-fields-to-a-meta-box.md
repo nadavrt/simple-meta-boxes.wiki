@@ -32,9 +32,9 @@ Creates a text input. By default it is not sanitized and can contain HTML and co
 Example:
 ```php
 array(
-    'title'    => 'Production Studio',
-    'id'      => 'production_studio',
-    'type'    => 'text',
+    'title' => 'Production Studio',
+    'id' => 'production_studio',
+    'type' => 'text',
 ),
 ```
 
@@ -43,9 +43,9 @@ Creates an email addresses. The field will be validated using PHP and will only 
 Example:
 ```php
 array(
-    'title'    => 'Studio Email',
-    'id'      => 'studio_email',
-    'type'    => 'email',
+    'title' => 'Studio Email',
+    'id' => 'studio_email',
+    'type' => 'email',
 ),
 ```
 
@@ -54,9 +54,9 @@ Creates a text area.
 Example:
 ```php
 array(
-    'title'    => 'Short Description',
-    'id'      => 'short_description',
-    'type'    => 'textarea',
+    'title' => 'Short Description',
+    'id' => 'short_description',
+    'type' => 'textarea',
 ),
 ```
 
@@ -65,10 +65,10 @@ Creates a checkbox selector. The checkbox field type requires an additional key 
 Example:
 ```php
 array(
-	'title'    => 'Genres',
-	'id'      => 'movie_genres',
+	'title' => 'Genres',
+	'id' => 'movie_genres',
 	'description' => 'Select the movie genres.',
-	'type'    => 'checkbox',
+	'type' => 'checkbox',
 	'choices' => array(
 		'action' => 'Action',
 		'comedy' => 'Comedy',
@@ -83,9 +83,9 @@ Creates a radio selector. The checkbox field type requires an additional key cal
 Example:
 ```php
 array(
-	'title'    => 'Released on Blu-ray',
-	'id'      => 'released_on_bd',
-	'type'    => 'radio',
+	'title' => 'Released on Blu-ray',
+	'id' => 'released_on_bd',
+	'type' => 'radio',
 	'choices' => array(
 		'yes' => 'Yes',
 		'no' => 'No',
@@ -98,9 +98,9 @@ Creates a select selector. The select field types requires an additional key cal
 Example:
 ```php
 array(
-	'title'    => 'Good Movie Snack',
-	'id'      => 'movie_snack',
-	'type'    => 'select',
+	'title' => 'Good Movie Snack',
+	'id' => 'movie_snack',
+	'type' => 'select',
 	'choices' => array(
 		'popcorn' => 'Popcorn',
 		'chocolate' => 'Chocolate',
@@ -114,10 +114,10 @@ Creates a colorpicker box.
 Example:
 ```php
 array(
-    'title'    => 'Movie Page Color',
-    'id'      => 'movie_color',
+    'title' => 'Movie Page Color',
+    'id' => 'movie_color',
     'description' => 'Select a color that represents this movie.',
-    'type'    => 'colorpicker',
+    'type' => 'colorpicker',
 ),
 ```
 
@@ -129,8 +129,8 @@ You can add a new preview-enabled file format by editing the $imageFormats array
 Example:
 ```php
 array(
-	'title'    => 'Movie Poster',
-	'id'   => 'movie_poster',
+	'title' => 'Movie Poster',
+	'id' => 'movie_poster',
 	'type' => 'file',
 ),
 ```
@@ -140,8 +140,8 @@ Creates a wysiwyg textarea. wysiwyg fields require the corresponding metabox to 
 Example:
 ```php
 array(
-	'title'    => 'Movie Review',
-	'id'   => 'movie_review',
+	'title' => 'Movie Review',
+	'id' => 'movie_review',
 	'type' => 'wysiwyg',
 	'args' => array(
 		'media_buttons' => FALSE, //hide the media buttons
