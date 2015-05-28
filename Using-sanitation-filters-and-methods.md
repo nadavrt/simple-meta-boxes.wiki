@@ -36,7 +36,7 @@ Lets create a new sanitation method together. The sanitation method will remove 
 ```
 We called the method 'sanitize_number', so the filter for it will be called 'number'. The method accepts the $data parameter, which contains the data input from the user. It then runs it against a regex expression to replace any non-numeric characters. Finally it returns the new data back to the class for saving.
 
-Now this method is ready and can be used as a filter in an actual field. Let's create an example field that will utilize the filter. First, create a metabox (see [adding meta boxes]((/nadavrt/simple-meta-boxes/wiki/Adding-meta-boxes) to learn how). Next lets add a new age field. The age field should accept only digits and as such will make use of the filter we created.
+Now this method is ready and can be used as a filter in an actual field. Let's create an example field that will utilize the filter. First, create a metabox (see [adding meta boxes](/nadavrt/simple-meta-boxes/wiki/Adding-meta-boxes) to learn how). Next lets add a new age field. The age field should accept only digits and as such will make use of the filter we created.
 ```php
 array(
     'title' => 'Age',
