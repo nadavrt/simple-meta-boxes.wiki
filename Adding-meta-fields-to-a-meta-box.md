@@ -14,7 +14,7 @@ Each meta field is represented by an array, and should be included inside the fi
 **repeater** - Boolean. Optional. Set to true to make this field a repeater.
 
 **type** - String. Optional. The current field type. The available field types are:
-* text
+* [`text`](/nadavrt/simple-meta-boxes/wiki/Adding-meta-fields-to-a-meta-box#text)
 * email
 * textarea
 * checkbox
@@ -27,7 +27,7 @@ Each meta field is represented by an array, and should be included inside the fi
 The default field (in case one is not specified) is text. Any illegal field type will be interpreted as a text field. For more information on field types see field types.
 
 ## Field Types ##
-### text ###
+### 'text' ###
 Creates a text input. By default it is not sanitized and can contain HTML and code. If you wish to limit a text field to plain text only pass it through the plain_text sanitation filter. The id and class sanitation filters may also come in handy depending on the situation.
 Example:
 ```php
@@ -39,7 +39,7 @@ array(
 ```
 
 ### email ###
-Creates an email addresses. Will only accept a valid email address.
+Creates an email addresses. The field will be validated using PHP and will only accept a valid email address. If you set this field to be a required field it will also be validated as a valid email by the javascript.
 Example:
 ```php
 array(
@@ -134,3 +134,15 @@ array(
 	'type' => 'file',
 ),
 ```
+
+### wysiwyg ###
+Creates a wysiwyg textarea. wysiwyg fields require the corresponding metabox to be seamless and cannot be used as a repeater field or as part of a repeater group. If a wysiwyg field is used incorrectly it will default to an input (in repeater fields) or textarea (all other occasions). The wysiwyg field supports an additional key called args. Args is an array of optional arguments that the field can accept. These arguments are synonymous with those $settings array used by the Wordpress core function [wp_editor](https://codex.wordpress.org/Function_Reference/wp_editor).
+Example:
+array(
+	'title'    => 'Movie Review',
+	'id'   => 'movie_review',
+	'type' => 'wysiwyg',
+	'args' => array(
+		'media_buttons' => FALSE, //hide the media buttons
+	),
+),
