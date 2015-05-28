@@ -48,3 +48,89 @@ array(
     'type'    => 'email',
 ),
 ```
+
+### textarea ###
+Creates a text area.
+Example:
+```php
+array(
+    'title'    => 'Short Description',
+    'id'      => 'short_description',
+    'type'    => 'textarea',
+),
+```
+
+### checkbox ###
+Creates a checkbox selector. The checkbox field type requires an additional key called choices. choices is an array that contains the key and value pairs of the checkboxes that will be rendered by this field.
+Example:
+```php
+array(
+	'title'    => 'Genres',
+	'id'      => 'movie_genres',
+	'description' => 'Select the movie genres.',
+	'type'    => 'checkbox',
+	'choices' => array(
+		'action' => 'Action',
+		'comedy' => 'Comedy',
+		'drama' => 'Drama',
+		'documentary' => 'Documentary'
+	),
+),
+```
+
+### radio ###
+Creates a radio selector. The checkbox field type requires an additional key called choices. choices is an array that contains the key and value pairs of the radio buttons that will be rendered by this field.
+Example:
+```php
+array(
+	'title'    => 'Released on Blu-ray',
+	'id'      => 'released_on_bd',
+	'type'    => 'radio',
+	'choices' => array(
+		'yes' => 'Yes',
+		'no' => 'No',
+	),
+),
+```
+
+### select ###
+Creates a select selector. The select field types requires an additional key called choices. choices is an array that contains the key and value pairs of the select selector that will be rendered by this field.
+Example:
+```php
+array(
+	'title'    => 'Good Movie Snack',
+	'id'      => 'movie_snack',
+	'type'    => 'select',
+	'choices' => array(
+		'popcorn' => 'Popcorn',
+		'chocolate' => 'Chocolate',
+		'none' => 'None',
+	),
+),
+```
+
+### colorpicker ###
+Creates a colorpicker box.
+Example:
+```php
+array(
+    'title'    => 'Movie Page Color',
+    'id'      => 'movie_color',
+    'description' => 'Select a color that represents this movie.',
+    'type'    => 'colorpicker',
+),
+```
+
+### file ###
+Creates a file-uploading button. By default the file field type accepts the following formats: jpg,jpeg,png,gif,pdf,txt,docx,xlsx and pptx.
+To add new formats add the desired format value to the $permittedUploadFormats array property of the Simple_Meta_Boxes class.
+The file field type can also show a preview image for image type files. It will do so by default for the following formats: jpg,jpeg,png and gif.
+You can add a new preview-enabled file format by editing the $imageFormats array inside the add_file_image method. Do take note that only image formats that can be rendered natively by the browser can be used.
+Example:
+```php
+array(
+	'title'    => 'Movie Poster',
+	'id'   => 'movie_poster',
+	'type' => 'file',
+),
+```
