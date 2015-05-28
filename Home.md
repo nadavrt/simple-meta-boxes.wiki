@@ -4,6 +4,6 @@
 * [Adding meta fields to a meta box](https://github.com/nadavrt/simple-meta-boxes/wiki/Adding-meta-fields-to-a-meta-box)
 
 ## Advanced Topics ##
-* [Using sanitation methods and filters](https://github.com/nadavrt/simple-meta-boxes/wiki/Using-sanitation-filters-and-methods)
-* Using reapeatable groups
+* [Using sanitation filters and methods](https://github.com/nadavrt/simple-meta-boxes/wiki/Using-sanitation-filters-and-methods)
+* Using repeatable groups
 * Creating your own custom meta fields
