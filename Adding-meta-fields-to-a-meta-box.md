@@ -27,7 +27,7 @@ Each meta field is represented by an array, and should be included inside the fi
 The default field (in case one is not specified) is text. Any illegal field type will be interpreted as a text field. For more information on field types see field types.
 
 ## Field Types ##
-### 'text' ###
+### text
 Creates a text input. By default it is not sanitized and can contain HTML and code. If you wish to limit a text field to plain text only pass it through the plain_text sanitation filter. The id and class sanitation filters may also come in handy depending on the situation.
 Example:
 ```php
@@ -38,7 +38,7 @@ array(
 ),
 ```
 
-### 'email' ###
+### email
 Creates an email addresses. The field will be validated using PHP and will only accept a valid email address. If you set this field to be a required field it will also be validated as a valid email by the javascript.
 Example:
 ```php
@@ -49,7 +49,7 @@ array(
 ),
 ```
 
-### 'textarea' ###
+### textarea
 Creates a text area.
 Example:
 ```php
@@ -60,7 +60,7 @@ array(
 ),
 ```
 
-### 'checkbox' ###
+### checkbox
 Creates a checkbox selector. The checkbox field type requires an additional key called choices. choices is an array that contains the key and value pairs of the checkboxes that will be rendered by this field.
 Example:
 ```php
@@ -78,7 +78,7 @@ array(
 ),
 ```
 
-### 'radio' ###
+### radio
 Creates a radio selector. The checkbox field type requires an additional key called choices. choices is an array that contains the key and value pairs of the radio buttons that will be rendered by this field.
 Example:
 ```php
@@ -93,7 +93,7 @@ array(
 ),
 ```
 
-### 'select' ###
+### select
 Creates a select selector. The select field types requires an additional key called choices. choices is an array that contains the key and value pairs of the select selector that will be rendered by this field.
 Example:
 ```php
@@ -109,7 +109,7 @@ array(
 ),
 ```
 
-### 'colorpicker' ###
+### colorpicker
 Creates a colorpicker box.
 Example:
 ```php
@@ -121,7 +121,7 @@ array(
 ),
 ```
 
-### 'file' ###
+### file
 Creates a file-uploading button. By default the file field type accepts the following formats: jpg,jpeg,png,gif,pdf,txt,docx,xlsx and pptx.
 To add new formats add the desired format value to the $permittedUploadFormats array property of the Simple_Meta_Boxes class.
 The file field type can also show a preview image for image type files. It will do so by default for the following formats: jpg,jpeg,png and gif.
@@ -135,7 +135,7 @@ array(
 ),
 ```
 
-### 'wysiwyg' ###
+### wysiwyg
 Creates a wysiwyg textarea. wysiwyg fields require the corresponding metabox to be seamless and cannot be used as a repeater field or as part of a repeater group. If a wysiwyg field is used incorrectly it will default to an input (in repeater fields) or textarea (all other occasions). The wysiwyg field supports an additional key called args. Args is an array of optional arguments that the field can accept. These arguments are synonymous with those $settings array used by the Wordpress core function [wp_editor](https://codex.wordpress.org/Function_Reference/wp_editor).
 Example:
 ```php
