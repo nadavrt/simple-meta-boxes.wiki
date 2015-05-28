@@ -11,6 +11,8 @@ Each meta field is represented by an array, and should be included inside the fi
 
 **required** - String. Optional. Add this key to make this a required field. The value of this key should be the string to display if the required field was not filled (or was filled incorrectly). The following field types does not support this feature due to it being redundant: radio,select,colorpicker.
 
+**sanitize** - Array. Optional.An array of sanitation methods the value of the field will pass through before it will be saved. For available sanitation methods, as well as how you can create custom ones, see [using sanitation filters and methods](/nadavrt/simple-meta-boxes/wiki/Using-sanitation-filters-and-methods)
+
 **repeater** - Boolean. Optional. Set to true to make this field a repeater.
 
 **type** - String. Optional. The current field type. The available field types are:
@@ -110,7 +112,7 @@ array(
 ```
 
 ### colorpicker
-Creates a colorpicker box.
+Creates a colorpicker box. The field will be validated by PHP and will only accept a vaild hex color value.
 Example:
 ```php
 array(
