@@ -138,6 +138,7 @@ array(
 ### 'wysiwyg' ###
 Creates a wysiwyg textarea. wysiwyg fields require the corresponding metabox to be seamless and cannot be used as a repeater field or as part of a repeater group. If a wysiwyg field is used incorrectly it will default to an input (in repeater fields) or textarea (all other occasions). The wysiwyg field supports an additional key called args. Args is an array of optional arguments that the field can accept. These arguments are synonymous with those $settings array used by the Wordpress core function [wp_editor](https://codex.wordpress.org/Function_Reference/wp_editor).
 Example:
+```php
 array(
 	'title'    => 'Movie Review',
 	'id'   => 'movie_review',
@@ -146,3 +147,4 @@ array(
 		'media_buttons' => FALSE, //hide the media buttons
 	),
 ),
+```
