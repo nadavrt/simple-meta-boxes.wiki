@@ -6,4 +6,4 @@
 ## Advanced Topics ##
 * [Using sanitation filters and methods](https://github.com/nadavrt/simple-meta-boxes/wiki/Using-sanitation-filters-and-methods)
 * [Using repeatable groups](https://github.com/nadavrt/simple-meta-boxes/wiki/Using-repeatable-groups)
-* Creating your own custom meta fields
+* [Creating your own custom meta fields](https://github.com/nadavrt/simple-meta-boxes/wiki/Creating-your-own-custom-meta-fields)
