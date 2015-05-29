@@ -13,7 +13,7 @@ Each meta field is represented by an array, and should be included inside the fi
 
 **sanitize** - Array. Optional.An array of sanitation methods the value of the field will pass through before it will be saved. For available sanitation methods, as well as how you can create custom ones, see [using sanitation filters and methods](/nadavrt/simple-meta-boxes/wiki/Using-sanitation-filters-and-methods).
 
-**repeater** - Boolean. Optional. Set to true to make this field a repeater.
+**repeater** - Boolean. Optional. Set to TRUE to make this field a repeater.
 
 **type** - String. Optional. The current field type. The available field types are:
 * [`text`](/nadavrt/simple-meta-boxes/wiki/Adding-meta-fields-to-a-meta-box#text)
