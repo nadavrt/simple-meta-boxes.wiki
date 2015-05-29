@@ -12,9 +12,9 @@ Please note that by default the colorpicker and email field types are sanitized 
 To use a filter add the 'sanitize' key to your field array. The value of the key should be an array containing all the names of the sanitation methods to be used (without the sanitize_ prefix). For example, to use the sanitize_id method on an input field one may create the following field:
 ```php
 array(
-    'title'    => 'This will be sanitized:',
-    'id'      => 'example_text',
-    'type'    => 'text',
+    'title' => 'This will be sanitized:',
+    'id' => 'example_text',
+    'type' => 'text',
     'sanitize' => array('id'),
 ),
 ```
