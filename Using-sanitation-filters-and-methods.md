@@ -9,7 +9,7 @@ All the sanitation filters are defined as methods inside sanitation-methods.php.
 Please note that by default the colorpicker and email field types are sanitized using their respective filter (color_picker and email). Editing the methods for these filter will also alter the way the colorpicker and email fields are filtered.
 
 ## Using Sanitation Filters
-To use a filter add the 'sanitize' key to your field array. The value of the key should be an array containing all the names of the sanitation methods to be used (without the sanitize_ prefix). For example, to use the sanitize_id method on an input field one may create the following field:
+To use a filter add the `sanitize` key to your field array. The value of the key should be an array containing all the names of the sanitation methods to be used (without the sanitize_ prefix). For example, to use the sanitize_id method on an input field one may create the following field:
 ```php
 array(
     'title' => 'This will be sanitized:',
@@ -34,7 +34,7 @@ Lets create a new sanitation method together. The sanitation method will remove 
 		return $data;
 	}
 ```
-We called the method 'sanitize_number', so the filter for it will be called 'number'. The method accepts the $data parameter, which contains the data input from the user. It then runs it against a regex expression to replace any non-numeric characters. Finally it returns the new data back to the class for saving.
+We called the method `sanitize_number`, so the filter for it will be called `number`. The method accepts the $data parameter, which contains the data input from the user. It then runs it against a regex expression to replace any non-numeric characters. Finally it returns the new data back to the class for saving.
 
 Now this method is ready and can be used as a filter in an actual field. Let's create an example field that will utilize the filter. First, create a metabox (see [adding meta boxes](/nadavrt/simple-meta-boxes/wiki/Adding-meta-boxes) to learn how). Next lets add a new age field. The age field should accept only digits and as such will make use of the filter we created.
 ```php
