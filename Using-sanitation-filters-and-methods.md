@@ -6,7 +6,7 @@ All the sanitation filters are defined as methods inside sanitation-methods.php.
 * color_picker
 * email
 
-Please note that by default the colorpicker and email field types are sanitized using their respective filter (color_picker and email). Changing the methods for these filter will also alter the way the colorpicker and email fields are filtered.
+Please note that by default the colorpicker and email field types are sanitized using their respective filter (color_picker and email). Editing the methods for these filter will also alter the way the colorpicker and email fields are filtered.
 
 ## Using Sanitation Filters
 To use a filter add the 'sanitize' key to your field array. The value of the key should be an array containing all the names of the sanitation methods to be used (without the sanitize_ prefix). For example, to use the sanitize_id method on an input field one may create the following field:
