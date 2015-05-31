@@ -6,17 +6,19 @@ Each metabox is an array with several keys. These keys give you the ability to c
 
 **title** - String. Required. The title of the metabox. This is what the end user will see.
 
+**show_title** - Boolean. Optional. Defaults to `TRUE`. Change to `FALSE` to hide the metabox title. Bear in mind that if you set `show_title` to `FALSE` your metabox will not have a handle. Metaboxes without a handle cannot be moved or minimized. The effect of hiding the title is best when combined with the `seamless` key. 
+
+**seamless** - Boolean. Optional. Add this key to make the metabox seamless. Seamless metaboxes don't have a background or handle and as a result integrate seamlessly into the CMS content flow. However, a seamless metabox cannot be minimized or moved (since it doesn't have a handle).
+
 **post_type** - Array. Optional. An array of the post types that this metabox should appear on. Example: `array( 'customer_forms', 'tv_reviews')`
 
-**page_templates** - Array. Optional. an array of page templates that this metabox should appear on. Each template must be written according to its full file name. Example: `'page_templates' => array('page-special.php', 'page-faq.php')`
+**page_template** - Array. Optional. an array of page templates that this metabox should appear on. Each template must be written according to its full file name. Example: `'page_templates' => array('page-special.php', 'page-faq.php')`
 
 **default** - String/Array. Optional. A default for this field. Notes: 
 * All field defaults should be strings, except for the checkbox field defaults which should be provided as an array.
 * Defaults cannot be specified for the select field type.
 * colopickers should have their default color entered with the hash tag sign. Example: `#359337`
 * The Simple Meta Boxes class will revert to the default option if a field is empty and if that field is saved with an empty string ('') as its value. If you wish to save an empty string instead of the default value either remove the default property, change the default property to an empty string or input a string with a backspace (' ') in the field before saving it.
-
-**seamless** - Boolean. Optional. Add this key to make the metabox seamless. Seamless metaboxes don't have a background or handle and as a result integrate seamlessly into the CMS content flow. However, a seamless metabox will not have a title (since it needs to be indiscernible from the rest of the Wordpress content) and cannot be closed/hidden from view or moved (since it doesn't have a handle).
 
 **repeater_group** - Array. Optional. Defines if the metabox should be a repeatable group (see repeatable groups). Defaults to `FALSE`.
 
