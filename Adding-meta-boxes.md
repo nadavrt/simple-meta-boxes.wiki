@@ -10,10 +10,10 @@ Each metabox is an array with several keys. These keys give you the ability to c
 
 **seamless** - Boolean. Optional. Add this key to make the metabox seamless. Seamless metaboxes don't have a background or handle and as a result integrate seamlessly into the CMS content flow. However, a seamless metabox cannot be minimized or moved (since it doesn't have a handle).
 
-**post_type** - String/Array. Optional. The post type or an array of the post types that this metabox should appear on. Example: `array( 'customer_forms', 'tv_reviews')`. 
+**post_type** - String/Array. Optional. The post type or an array of the post types that this metabox should appear on. Example: `array( 'customer_forms', 'tv_reviews')`.  
 To include the metabox in all post types give the `post_type` key the value of `post`.
 
-**page_template** - String/Array. Optional. The page template or an array of page templates that this metabox should appear on. Each template must be written according to its full file name. Example: `'page_templates' => array('page-special.php', 'page-faq.php')`. 
+**page_template** - String/Array. Optional. The page template or an array of page templates that this metabox should appear on. Each template must be written according to its full file name. Example: `'page_templates' => array('page-special.php', 'page-faq.php')`.  
 To include the metabox in all page templates give the `page_templates` key the value of `page`. 
 
 **default** - String/Array. Optional. A default for this field. Notes: 
