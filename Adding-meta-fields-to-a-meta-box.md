@@ -28,6 +28,12 @@ Each meta field is represented by an array, and should be included inside the fi
 
 The default field (in case one is not specified) is text. Any illegal field type will be interpreted as a text field. For more information on field types see field types.
 
+**default** - String/Array. Optional. The default value for this field. Notes:
+* Defaults cannot be specified for the select field type.
+* Colopickers should have their default color provided with the hashtag sign. Example: `#359337`
+* All field type defaults should be provided as strings, except for the checkbox field defaults which should be provided as an array.
+* Simple Meta Boxes will revert to the default option if a field is empty and if that field is saved with an empty string ('') as its value. If you wish to save an empty string instead of the default value either remove the default property key, change the default property to an empty string or input a string with a single backspace (' ') in the field before saving it.
+
 ## Field Types ##
 ### text
 Creates a text input. By default it is not sanitized and can contain HTML and code. If you wish to limit a text field to plain text only pass it through the plain_text sanitation filter. The id and class sanitation filters may also come in handy depending on the situation.
