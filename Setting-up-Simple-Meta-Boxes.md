@@ -37,7 +37,7 @@ $metaboxes['movie_information'] = array(
 	)
 );
 
-$cmb = new Simple_Meta_Boxes($metaboxes);
+$smb = new Simple_Meta_Boxes($metaboxes);
 ```
 
 All set up and ready for some meta box magic? See [Adding meta boxes](https://github.com/nadavrt/simple-meta-boxes/wiki/Adding-meta-boxes) and [Adding meta fields to a meta box](https://github.com/nadavrt/simple-meta-boxes/wiki/Adding-meta-fields-to-a-meta-box).
