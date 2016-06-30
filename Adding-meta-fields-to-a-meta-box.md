@@ -47,8 +47,7 @@ array(
 ```
 
 ### email
-Creates an email addresses. The field will be validated using PHP and will only accept a valid email address. If you set this field to be a required field it will also be validated as a valid email by the javascript.
-Example:
+Creates an email input. The field will be validated on the server side using PHP and will only accept a valid email address. On the client side HTML5 supported browsers will validate the email upon trying to submit the page. Furthermore, If you set this field to be a required field the email will also be validated by the Simple Meta Boxes' JavaScript field validation class. Example:
 ```php
 array(
     'title' => 'Studio Email',
