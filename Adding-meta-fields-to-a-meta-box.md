@@ -26,7 +26,7 @@ Each meta field is represented by an array, and should be included inside the `f
 * [`file`](/nadavrt/simple-meta-boxes/wiki/Adding-meta-fields-to-a-meta-box#file)
 * [`wysiwyg`](/nadavrt/simple-meta-boxes/wiki/Adding-meta-fields-to-a-meta-box#wysiwyg)
 
-The default field (in case one is not specified) is text. Any illegal field type will be interpreted as a text field. For more information on field types see field types.
+The default field (in case one is not specified) is text. Any illegal field type will be interpreted as a text field. For more information on field types see the field types section.
 
 **default** - String/Array. Optional. The default value for this field. Notes:
 * Defaults cannot be specified for the select field type.
