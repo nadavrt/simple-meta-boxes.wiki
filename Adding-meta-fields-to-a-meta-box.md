@@ -1,4 +1,4 @@
-Each meta field is represented by an array, and should be included inside the fields key of the desired metabox. Each field you add to your meta box can accept several keys (arguments).
+Each meta field is represented by an array, and should be included inside the `fields` key of the desired metabox. Each field you add to your meta box can accept several keys (arguments).
 
 ## Available Field Keys ##
 **id** - String. Required. The field id. Should be in slug form and must be unique to this field AND to this box. You cannot use the same field id in different boxes. Example: `my_field`
