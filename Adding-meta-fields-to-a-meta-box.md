@@ -23,6 +23,7 @@ Each meta field is represented by an array, and should be included inside the `f
 * [`radio`](/nadavrt/simple-meta-boxes/wiki/Adding-meta-fields-to-a-meta-box#radio)
 * [`select`](/nadavrt/simple-meta-boxes/wiki/Adding-meta-fields-to-a-meta-box#select)
 * [`colorpicker`](/nadavrt/simple-meta-boxes/wiki/Adding-meta-fields-to-a-meta-box#colorpicker)
+* [`media`](/nadavrt/simple-meta-boxes/wiki/Adding-meta-fields-to-a-meta-box#media)
 * [`file`](/nadavrt/simple-meta-boxes/wiki/Adding-meta-fields-to-a-meta-box#file)
 * [`wysiwyg`](/nadavrt/simple-meta-boxes/wiki/Adding-meta-fields-to-a-meta-box#wysiwyg)
 
@@ -128,6 +129,17 @@ array(
 ),
 ```
 
+### media
+Creates a media-uploading button. Clicking on this button will open the Wordpress media uploader and allow users to view, select, upload and delete files. The type of files that can be uploaded depend on Wordpress' own restrictions and the degree to which users can use the media uploader is subject to their user privileges.
+Example:
+```php
+array(
+	'title' => 'Movie Poster',
+	'id' => 'movie_poster',
+	'type' => 'media',
+),
+```
+
 ### file
 Creates a file-uploading button. By default the file field type accepts the following formats: jpg,jpeg,png,gif,pdf,txt,docx,xlsx and pptx.
 To add new formats add the desired format value to the $permittedUploadFormats array property of the Simple_Meta_Boxes class.
@@ -136,8 +148,8 @@ You can add a new preview-enabled file format by editing the $imageFormats array
 Example:
 ```php
 array(
-	'title' => 'Movie Poster',
-	'id' => 'movie_poster',
+	'title' => 'Movie Revenues (Excel Spreadsheet)',
+	'id' => 'movie_revenues',
 	'type' => 'file',
 ),
 ```
