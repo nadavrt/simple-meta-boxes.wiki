@@ -64,5 +64,3 @@ This is a very simple example without any HTML formatting but it nonetheless sho
 * Since meta keys are always saved as strings this example uses [type casting](http://php.net/manual/en/language.types.type-juggling.php#language.types.typecasting) to ensure that the group iterator (in this case `$groupIterator`) will be a valid integer.
 * `isset` is being used while accessing meta field keys to prevent cases in which some fields in the group might not exist. To prevent server errors it is recommended not to skip this vital step.
 * Although not shown in this example it is always a good idea to [escape the meta key values](https://codex.wordpress.org/Validating_Sanitizing_and_Escaping_User_Data#Escaping:_Securing_Output) before echoing them.
-
-Do you prefer to make use of a multidimensional array that contains the entire group? The following function should have you covered:
