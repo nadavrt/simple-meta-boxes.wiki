@@ -31,38 +31,38 @@ To include the metabox in all page templates give the `page_templates` key the v
 Creating a metabox with one custom text field that will be displayed on movie post types:
 ```php
 $metaboxes['movie_information'] = array(
-	'id'          => 'movie_information',
-	'title'       => 'Movie Information',
-	'post_type'   => array( 'movies' ),
-	'description' => 'You can add the movie\'s information here.',
-	'fields'      => array(
+    'id'          => 'movie_information',
+    'title'       => 'Movie Information',
+    'post_type'   => array( 'movies' ),
+    'description' => 'You can add the movie\'s information here.',
+    'fields'      => array(
         array(
-		    'title'    => 'Production Studio',
-		    'id'      => 'production_studio',
-		    'type'    => 'text',
-		),
-	)
+            'title'    => 'Production Studio',
+            'id'      => 'production_studio',
+            'type'    => 'text',
+        ),
+    )
 );
 ```
   
 Creating a metabox with one custom colorpicker field that will be displayed on pages associated with the page-special.php page template.
 ```php
 $metaboxes['special_settings'] = array(
-	'id'          => 'special_settings',
-	'title'       => 'Special Settings',
-	'page_templates' => array( 'page-special.php' ),
-	'fields'      => array(
+    'id'          => 'special_settings',
+    'title'       => 'Special Settings',
+    'page_templates' => array( 'page-special.php' ),
+    'fields'      => array(
         array(
-		    'title'    => 'Page Color',
-		    'id'      => 'page_color',
-		    'description' => 'Select a color that represents this page.',
-		    'type'    => 'colorpicker',
-		),
-	)
+            'title'    => 'Page Color',
+            'id'      => 'page_color',
+            'description' => 'Select a color that represents this page.',
+            'type'    => 'colorpicker',
+        ),
+    )
 );
 ```
 
-Creating a metabox that will appear on all posts and pages.
+Creating a metabox that will be displayed on all posts and pages.
 ```php
 $metaboxes['seo_fields'] = array(
     'id' => 'seo_fields',
