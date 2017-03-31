@@ -61,3 +61,30 @@ $metaboxes['special_settings'] = array(
 	)
 );
 ```
+
+Creating a metabox that will appear on all posts and pages.
+```php
+$metaboxes['seo_fields'] = array(
+    'id' => 'seo_fields',
+    'title' => 'SEO',
+    'post_type' => 'post',
+    'page_templates' => 'page',
+    'fields' => array(
+        array(
+            'title' => 'Meta Title',
+            'id' => 'seo_meta_title',
+            'type' => 'text',
+        ),
+        array(
+            'title' => 'Meta Description',
+            'id' => 'seo_meta_description',
+            'type' => 'text',
+        ),
+        array(
+            'title' => 'Meta Keywords',
+            'id' => 'seo_meta_keywords',
+            'type' => 'text',
+        ),
+    )
+);
+```
