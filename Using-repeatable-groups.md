@@ -77,7 +77,7 @@ The example above is serviceable, but this method could add many lines of code t
 function smb_get_group($groupName = FALSE, $groupFields = FALSE)
 {
     if ( !$groupName || !$groupFields ) return FALSE;
-    if ( !$post ) global $post;
+    if ( !isset($post) ) global $post;
     
     $groupIterator = $post->$groupName;
     if ( !$groupIterator || ($groupIterator == '') || !is_numeric($groupIterator) ) return FALSE;
