@@ -65,7 +65,7 @@ This is a very simple example without any HTML formatting but it nonetheless sho
 * `isset` is being used while accessing meta field keys to prevent cases in which some fields in the group might not exist. To prevent server errors it is recommended not to skip this vital step.
 * Although not shown in this example it is always a good idea to [escape the meta key values](https://codex.wordpress.org/Validating_Sanitizing_and_Escaping_User_Data#Escaping:_Securing_Output) before echoing them.
 
-The example above is serviceable, but this method could add many lines of code to projects that make us of multiple repeatable groups. To simplify things add this neat helper function to `functions.php`:
+The example above is serviceable, but this method could add many lines of code to projects that make use of multiple repeatable groups. To simplify things add this neat helper function to `functions.php`:
 ```php
 /**
 *   Retrieves a repeater group as a multidimentional array.
