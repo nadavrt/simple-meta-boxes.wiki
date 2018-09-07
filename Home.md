@@ -7,3 +7,6 @@
 * [Using sanitation filters and methods](https://github.com/nadavrt/simple-meta-boxes/wiki/Using-sanitation-filters-and-methods)
 * [Using repeatable groups](https://github.com/nadavrt/simple-meta-boxes/wiki/Using-repeatable-groups)
 * [Creating your own custom meta fields](https://github.com/nadavrt/simple-meta-boxes/wiki/Creating-your-own-custom-meta-fields)
+
+## Legacy ##
+* [Iterating over a repeatable group prior to version 1.2](https://github.com/nadavrt/simple-meta-boxes/wiki/Iterating-over-a-repeatable-group-prior-to-version-1.2)
